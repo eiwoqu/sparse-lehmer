@@ -1,0 +1,5 @@
+terms one equal above total
+4 86 0 154 240
+5 20 4 20024 20048
+6 898 15 311487 312400
+PASS anchor, constants and all finite cases in the note
